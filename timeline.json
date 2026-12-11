@@ -1,0 +1,669 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2394,
+  "durationSec": 79.8,
+  "subtitles": [
+    {
+      "startSec": 0.15,
+      "endSec": 0.9,
+      "text": "neuroscience shows"
+    },
+    {
+      "startSec": 0.9,
+      "endSec": 1.325,
+      "text": "that when"
+    },
+    {
+      "startSec": 1.325,
+      "endSec": 1.75,
+      "text": "you focus"
+    },
+    {
+      "startSec": 1.75,
+      "endSec": 2.15,
+      "text": "on the"
+    },
+    {
+      "startSec": 2.15,
+      "endSec": 2.75,
+      "text": "good in life,"
+    },
+    {
+      "startSec": 2.75,
+      "endSec": 3.5,
+      "text": "your brain"
+    },
+    {
+      "startSec": 3.5,
+      "endSec": 4.75,
+      "text": "can literally rewire"
+    },
+    {
+      "startSec": 4.75,
+      "endSec": 5.35,
+      "text": "itself"
+    },
+    {
+      "startSec": 5.35,
+      "endSec": 6.075,
+      "text": "to look for"
+    },
+    {
+      "startSec": 6.075,
+      "endSec": 6.8,
+      "text": "even more good."
+    },
+    {
+      "startSec": 7.0,
+      "endSec": 7.475,
+      "text": "and a"
+    },
+    {
+      "startSec": 7.475,
+      "endSec": 7.95,
+      "text": "strange experiment"
+    },
+    {
+      "startSec": 7.95,
+      "endSec": 8.8,
+      "text": "with a newspaper"
+    },
+    {
+      "startSec": 8.8,
+      "endSec": 9.65,
+      "text": "shows how."
+    },
+    {
+      "startSec": 9.9,
+      "endSec": 10.375,
+      "text": "this is"
+    },
+    {
+      "startSec": 10.375,
+      "endSec": 10.85,
+      "text": "the magic"
+    },
+    {
+      "startSec": 10.85,
+      "endSec": 11.85,
+      "text": "of neuroplasticity."
+    },
+    {
+      "startSec": 12.0,
+      "endSec": 12.9,
+      "text": "your brain has"
+    },
+    {
+      "startSec": 12.9,
+      "endSec": 13.725,
+      "text": "about 86"
+    },
+    {
+      "startSec": 13.725,
+      "endSec": 14.55,
+      "text": "billion neurons."
+    },
+    {
+      "startSec": 14.85,
+      "endSec": 15.31,
+      "text": "every time"
+    },
+    {
+      "startSec": 15.31,
+      "endSec": 16.0,
+      "text": "you notice something,"
+    },
+    {
+      "startSec": 16.0,
+      "endSec": 16.4,
+      "text": "a group"
+    },
+    {
+      "startSec": 16.4,
+      "endSec": 16.8,
+      "text": "of them"
+    },
+    {
+      "startSec": 16.8,
+      "endSec": 17.45,
+      "text": "fires together."
+    },
+    {
+      "startSec": 17.55,
+      "endSec": 18.09,
+      "text": "and neurons"
+    },
+    {
+      "startSec": 18.09,
+      "endSec": 18.9,
+      "text": "that fire together,"
+    },
+    {
+      "startSec": 18.9,
+      "endSec": 19.95,
+      "text": "wire together."
+    },
+    {
+      "startSec": 20.2,
+      "endSec": 20.9,
+      "text": "repeat it,"
+    },
+    {
+      "startSec": 20.9,
+      "endSec": 21.85,
+      "text": "and that connection"
+    },
+    {
+      "startSec": 21.85,
+      "endSec": 22.9,
+      "text": "gets stronger, faster,"
+    },
+    {
+      "startSec": 22.9,
+      "endSec": 23.375,
+      "text": "and easier"
+    },
+    {
+      "startSec": 23.375,
+      "endSec": 23.85,
+      "text": "to use."
+    },
+    {
+      "startSec": 24.0,
+      "endSec": 24.54,
+      "text": "like a"
+    },
+    {
+      "startSec": 24.54,
+      "endSec": 25.35,
+      "text": "path through grass,"
+    },
+    {
+      "startSec": 25.45,
+      "endSec": 25.83,
+      "text": "the more"
+    },
+    {
+      "startSec": 25.83,
+      "endSec": 26.4,
+      "text": "you walk it,"
+    },
+    {
+      "startSec": 26.4,
+      "endSec": 26.925,
+      "text": "the clearer"
+    },
+    {
+      "startSec": 26.925,
+      "endSec": 27.45,
+      "text": "it gets."
+    },
+    {
+      "startSec": 27.85,
+      "endSec": 28.55,
+      "text": "that's why what"
+    },
+    {
+      "startSec": 28.55,
+      "endSec": 29.25,
+      "text": "you repeatedly notice,"
+    },
+    {
+      "startSec": 29.25,
+      "endSec": 29.975,
+      "text": "your brain gets"
+    },
+    {
+      "startSec": 29.975,
+      "endSec": 30.7,
+      "text": "better at finding."
+    },
+    {
+      "startSec": 30.95,
+      "endSec": 31.9,
+      "text": "focus on threats,"
+    },
+    {
+      "startSec": 31.9,
+      "endSec": 32.46,
+      "text": "and you"
+    },
+    {
+      "startSec": 32.46,
+      "endSec": 33.3,
+      "text": "spot more threats."
+    },
+    {
+      "startSec": 33.45,
+      "endSec": 33.9,
+      "text": "focus on"
+    },
+    {
+      "startSec": 33.9,
+      "endSec": 34.35,
+      "text": "the good,"
+    },
+    {
+      "startSec": 34.35,
+      "endSec": 34.89,
+      "text": "and you"
+    },
+    {
+      "startSec": 34.89,
+      "endSec": 35.7,
+      "text": "spot more good."
+    },
+    {
+      "startSec": 35.95,
+      "endSec": 36.4,
+      "text": "here's the"
+    },
+    {
+      "startSec": 36.4,
+      "endSec": 36.85,
+      "text": "weird part."
+    },
+    {
+      "startSec": 36.95,
+      "endSec": 37.425,
+      "text": "a psychologist"
+    },
+    {
+      "startSec": 37.425,
+      "endSec": 37.9,
+      "text": "asked people"
+    },
+    {
+      "startSec": 37.9,
+      "endSec": 38.375,
+      "text": "to count"
+    },
+    {
+      "startSec": 38.375,
+      "endSec": 38.85,
+      "text": "the photos"
+    },
+    {
+      "startSec": 38.85,
+      "endSec": 39.5,
+      "text": "in a newspaper."
+    },
+    {
+      "startSec": 39.65,
+      "endSec": 40.45,
+      "text": "on page two,"
+    },
+    {
+      "startSec": 40.45,
+      "endSec": 41.15,
+      "text": "in letters over"
+    },
+    {
+      "startSec": 41.15,
+      "endSec": 41.85,
+      "text": "two inches high,"
+    },
+    {
+      "startSec": 41.85,
+      "endSec": 42.55,
+      "text": "it said:"
+    },
+    {
+      "startSec": 42.55,
+      "endSec": 43.25,
+      "text": "stop counting."
+    },
+    {
+      "startSec": 43.25,
+      "endSec": 44.0,
+      "text": "there are"
+    },
+    {
+      "startSec": 44.0,
+      "endSec": 44.75,
+      "text": "43 photographs."
+    },
+    {
+      "startSec": 44.95,
+      "endSec": 45.51,
+      "text": "people who"
+    },
+    {
+      "startSec": 45.51,
+      "endSec": 46.35,
+      "text": "called themselves lucky"
+    },
+    {
+      "startSec": 46.35,
+      "endSec": 46.85,
+      "text": "saw it"
+    },
+    {
+      "startSec": 46.85,
+      "endSec": 47.35,
+      "text": "in seconds."
+    },
+    {
+      "startSec": 47.5,
+      "endSec": 48.4,
+      "text": "the unlucky ones"
+    },
+    {
+      "startSec": 48.4,
+      "endSec": 49.125,
+      "text": "kept counting for"
+    },
+    {
+      "startSec": 49.125,
+      "endSec": 49.85,
+      "text": "about two minutes,"
+    },
+    {
+      "startSec": 49.95,
+      "endSec": 50.33,
+      "text": "and missed"
+    },
+    {
+      "startSec": 50.33,
+      "endSec": 50.9,
+      "text": "a second message"
+    },
+    {
+      "startSec": 50.9,
+      "endSec": 52.75,
+      "text": "offering them $250."
+    },
+    {
+      "startSec": 52.85,
+      "endSec": 53.65,
+      "text": "same page."
+    },
+    {
+      "startSec": 53.85,
+      "endSec": 54.471,
+      "text": "they were just"
+    },
+    {
+      "startSec": 54.471,
+      "endSec": 55.3,
+      "text": "looking for something else."
+    },
+    {
+      "startSec": 55.45,
+      "endSec": 55.83,
+      "text": "and you"
+    },
+    {
+      "startSec": 55.83,
+      "endSec": 56.4,
+      "text": "can train it."
+    },
+    {
+      "startSec": 56.5,
+      "endSec": 57.1,
+      "text": "people who wrote"
+    },
+    {
+      "startSec": 57.1,
+      "endSec": 57.9,
+      "text": "a few thank-you letters"
+    },
+    {
+      "startSec": 57.9,
+      "endSec": 58.65,
+      "text": "had brains more"
+    },
+    {
+      "startSec": 58.65,
+      "endSec": 59.4,
+      "text": "tuned to gratitude"
+    },
+    {
+      "startSec": 59.4,
+      "endSec": 60.55,
+      "text": "three months later."
+    },
+    {
+      "startSec": 60.9,
+      "endSec": 61.65,
+      "text": "and people who wrote"
+    },
+    {
+      "startSec": 61.65,
+      "endSec": 62.4,
+      "text": "down three good things"
+    },
+    {
+      "startSec": 62.4,
+      "endSec": 63.4,
+      "text": "every night,"
+    },
+    {
+      "startSec": 63.4,
+      "endSec": 63.875,
+      "text": "for just"
+    },
+    {
+      "startSec": 63.875,
+      "endSec": 64.35,
+      "text": "one week,"
+    },
+    {
+      "startSec": 64.35,
+      "endSec": 65.35,
+      "text": "were still happier"
+    },
+    {
+      "startSec": 65.35,
+      "endSec": 66.4,
+      "text": "six months later."
+    },
+    {
+      "startSec": 66.55,
+      "endSec": 66.95,
+      "text": "but it's"
+    },
+    {
+      "startSec": 66.95,
+      "endSec": 67.35,
+      "text": "not instant."
+    },
+    {
+      "startSec": 67.45,
+      "endSec": 68.4,
+      "text": "one good thought"
+    },
+    {
+      "startSec": 68.4,
+      "endSec": 69.35,
+      "text": "won't rewire anything."
+    },
+    {
+      "startSec": 69.5,
+      "endSec": 69.88,
+      "text": "it's a"
+    },
+    {
+      "startSec": 69.88,
+      "endSec": 70.45,
+      "text": "skill you train,"
+    },
+    {
+      "startSec": 70.45,
+      "endSec": 71.4,
+      "text": "with small reps,"
+    },
+    {
+      "startSec": 71.4,
+      "endSec": 72.25,
+      "text": "every day."
+    },
+    {
+      "startSec": 72.45,
+      "endSec": 73.35,
+      "text": "tonight, write down"
+    },
+    {
+      "startSec": 73.35,
+      "endSec": 74.075,
+      "text": "three good things"
+    },
+    {
+      "startSec": 74.075,
+      "endSec": 74.8,
+      "text": "from your day,"
+    },
+    {
+      "startSec": 74.8,
+      "endSec": 75.325,
+      "text": "and why"
+    },
+    {
+      "startSec": 75.325,
+      "endSec": 75.85,
+      "text": "they happened."
+    },
+    {
+      "startSec": 76.0,
+      "endSec": 76.675,
+      "text": "tell me one of"
+    },
+    {
+      "startSec": 76.675,
+      "endSec": 77.35,
+      "text": "them in the comments,"
+    },
+    {
+      "startSec": 77.45,
+      "endSec": 77.97,
+      "text": "and send"
+    },
+    {
+      "startSec": 77.97,
+      "endSec": 78.75,
+      "text": "this to someone"
+    },
+    {
+      "startSec": 78.75,
+      "endSec": 79.15,
+      "text": "who needs"
+    },
+    {
+      "startSec": 79.15,
+      "endSec": 79.75,
+      "text": "to hear it."
+    }
+  ],
+  "sfx": [
+    {
+      "atSec": 3.55,
+      "file": "sfx/spark.wav",
+      "gainDb": -17,
+      "trigger": "Brain pathways rewire gold"
+    },
+    {
+      "atSec": 7.0,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -18,
+      "trigger": "Camera whip to newspaper teaser"
+    },
+    {
+      "atSec": 12.95,
+      "file": "sfx/pop.wav",
+      "gainDb": -16,
+      "trigger": "86 billion neurons badge"
+    },
+    {
+      "atSec": 16.8,
+      "file": "sfx/spark.wav",
+      "gainDb": -16,
+      "trigger": "Neurons fire together"
+    },
+    {
+      "atSec": 18.95,
+      "file": "sfx/chime_ok.wav",
+      "gainDb": -17,
+      "trigger": "Wire together synapse bridge"
+    },
+    {
+      "atSec": 21.85,
+      "file": "sfx/pop.wav",
+      "gainDb": -17,
+      "trigger": "Myelin rings snap on"
+    },
+    {
+      "atSec": 24.0,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -18,
+      "trigger": "Glide to grass meadow path"
+    },
+    {
+      "atSec": 30.95,
+      "file": "sfx/buzz_miss.wav",
+      "gainDb": -18,
+      "trigger": "Threat scanner red highlight"
+    },
+    {
+      "atSec": 33.5,
+      "file": "sfx/chime_ok.wav",
+      "gainDb": -17,
+      "trigger": "Good scanner green highlight"
+    },
+    {
+      "atSec": 36.0,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -18,
+      "trigger": "Whip to newspaper experiment"
+    },
+    {
+      "atSec": 42.1,
+      "file": "sfx/pop.wav",
+      "gainDb": -15,
+      "trigger": "STOP COUNTING 43 photos highlight"
+    },
+    {
+      "atSec": 46.3,
+      "file": "sfx/chime_ok.wav",
+      "gainDb": -16,
+      "trigger": "Lucky saw it in seconds"
+    },
+    {
+      "atSec": 51.3,
+      "file": "sfx/buzz_miss.wav",
+      "gainDb": -16,
+      "trigger": "Missed $250 ad"
+    },
+    {
+      "atSec": 56.4,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -18,
+      "trigger": "Glide to gratitude letters & brain"
+    },
+    {
+      "atSec": 65.3,
+      "file": "sfx/chime_ok.wav",
+      "gainDb": -17,
+      "trigger": "6 months happier graph"
+    },
+    {
+      "atSec": 68.4,
+      "file": "sfx/buzz_miss.wav",
+      "gainDb": -18,
+      "trigger": "Single spine retracts"
+    },
+    {
+      "atSec": 70.6,
+      "file": "sfx/spark.wav",
+      "gainDb": -16,
+      "trigger": "Daily reps lock spine"
+    },
+    {
+      "atSec": 72.5,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -18,
+      "trigger": "Glide to tonight's notebook"
+    }
+  ]
+}
